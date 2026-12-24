@@ -1,8 +1,8 @@
 window.__ALPHA_RADAR_LIVE_DATA__ = {
-  "generatedAt": "2026-12-23T19:00:24.450Z",
+  "generatedAt": "2026-12-24T00:23:44.146Z",
   "diagnostics": {
     "version": "data-pipeline-v2",
-    "generatedAt": "2026-12-23T19:00:24.450Z",
+    "generatedAt": "2026-12-24T00:23:44.146Z",
     "schedule": "every_2_hours",
     "mode": "youtube_rss_with_estimated_metrics",
     "youtubeApiEnabled": false,
@@ -10,12 +10,12 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
     "successfulSources": 34,
     "failedSources": 6,
     "fetchedVideos": 465,
-    "acceptedVideos": 189,
-    "filteredVideos": 276,
-    "outputVideos": 189,
+    "acceptedVideos": 186,
+    "filteredVideos": 279,
+    "outputVideos": 186,
     "maxPerSource": 8,
     "apiStatsCount": 0,
-    "directLinks": 189,
+    "directLinks": 186,
     "qualityNote": "当前未配置 YOUTUBE_API_KEY，热度为频道基线估算；标题、发布时间、封面和原视频链接来自 YouTube RSS。"
   },
   "sources": [
@@ -1004,8 +1004,8 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "strict": true,
       "quality": "ok",
       "fetchedCount": 15,
-      "acceptedCount": 4,
-      "filteredCount": 11,
+      "acceptedCount": 3,
+      "filteredCount": 12,
       "error": ""
     },
     {
@@ -1037,8 +1037,8 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "strict": true,
       "quality": "ok",
       "fetchedCount": 15,
-      "acceptedCount": 7,
-      "filteredCount": 8,
+      "acceptedCount": 5,
+      "filteredCount": 10,
       "error": ""
     },
     {
@@ -1298,6 +1298,65 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
   ],
   "videos": [
     {
+      "id": "chainlink-OZjMUuBrIG4",
+      "title": "How Tokenized Markets Scale | Nasdaq and Chainlink at Sibos",
+      "person": "Sergey Nazarov",
+      "investor": "",
+      "sourceId": "chainlink",
+      "domain": "Crypto",
+      "platform": "YouTube",
+      "originalUrl": "https://www.youtube.com/watch?v=OZjMUuBrIG4",
+      "linkStatus": "verified",
+      "publishedAt": "2026-12-23T19:00:28+00:00",
+      "discoveredAt": "2026-12-24T00:23:44.146Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
+      "durationMin": 0,
+      "contentType": "officialLaunch",
+      "novelty": 78,
+      "editorBoost": 3,
+      "thumbnail": "https://i4.ytimg.com/vi/OZjMUuBrIG4/hqdefault.jpg",
+      "summary": "链上与加密信号，来自 Chainlink：How Tokenized Markets Scale | Nasdaq and Chainlink at Sibos",
+      "topics": [
+        "Oracles",
+        "Tokenization",
+        "Interop"
+      ],
+      "assets": [
+        "LINK"
+      ],
+      "relevance": 92,
+      "quality": {
+        "metrics": "estimated",
+        "transcript": "not_connected",
+        "summary": "title_based",
+        "sourceVerified": true
+      },
+      "metrics": [
+        {
+          "at": "2026-12-23T18:23:47.289Z",
+          "views": 29595,
+          "likes": 643,
+          "comments": 71,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 41104,
+          "likes": 945,
+          "comments": 115,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
+        }
+      ]
+    },
+    {
       "id": "openai-3Zat8CbqKqw",
       "title": "What's new in ChatGPT for Financial Services",
       "person": "Sam Altman",
@@ -1309,7 +1368,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-22T19:47:14+00:00",
       "discoveredAt": "2026-12-22T21:28:58.659Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 86,
@@ -1387,6 +1446,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 764486,
+          "likes": 17583,
+          "comments": 2141,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -1402,7 +1472,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-21T14:10:11+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 86,
@@ -1492,6 +1562,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 1169815,
+          "likes": 26906,
+          "comments": 3275,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -1507,7 +1588,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-16T15:11:59+00:00",
       "discoveredAt": "2026-12-17T13:09:07.357Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -1530,17 +1611,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 85074,
-          "likes": 1957,
-          "comments": 238,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 86148,
@@ -1617,6 +1687,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 91899,
+          "likes": 2114,
+          "comments": 257,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -1632,7 +1713,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-16T10:28:33+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 86,
@@ -1722,6 +1803,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 327914,
+          "likes": 7542,
+          "comments": 918,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -1737,7 +1829,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-11T20:53:08+00:00",
       "discoveredAt": "2026-12-17T13:09:07.357Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -1760,17 +1852,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 99642,
-          "likes": 2292,
-          "comments": 279,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 100219,
@@ -1847,6 +1928,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 103591,
+          "likes": 2383,
+          "comments": 290,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -1862,7 +1954,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-09T19:31:03+00:00",
       "discoveredAt": "2026-12-17T13:09:07.357Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -1885,17 +1977,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 133950,
-          "likes": 3081,
-          "comments": 375,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 134572,
@@ -1972,6 +2053,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 138267,
+          "likes": 3180,
+          "comments": 387,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -1987,7 +2079,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-06T15:06:31+00:00",
       "discoveredAt": "2026-12-17T13:09:07.357Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -2010,17 +2102,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 82342,
-          "likes": 1894,
-          "comments": 231,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 82632,
@@ -2097,6 +2178,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 84388,
+          "likes": 1941,
+          "comments": 236,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -2112,7 +2204,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-28T09:00:37+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 86,
@@ -2135,17 +2227,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 372980,
-          "likes": 8579,
-          "comments": 1044,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 373772,
@@ -2222,6 +2303,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 377580,
+          "likes": 8684,
+          "comments": 1057,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -2237,7 +2329,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-07T17:09:36+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "podcast",
       "novelty": 78,
@@ -2325,6 +2417,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 142542,
+          "likes": 3278,
+          "comments": 399,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -2340,7 +2443,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-03T14:30:34+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "podcast",
       "novelty": 78,
@@ -2428,6 +2531,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 139364,
+          "likes": 3205,
+          "comments": 390,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -2443,7 +2557,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-02T14:30:09+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "podcast",
       "novelty": 78,
@@ -2531,6 +2645,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 190594,
+          "likes": 4384,
+          "comments": 534,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -2546,7 +2671,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-24T17:18:04+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "podcast",
       "novelty": 78,
@@ -2635,6 +2760,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 117600,
+          "likes": 2705,
+          "comments": 329,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -2650,7 +2786,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-24T17:53:42+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "keynote",
       "novelty": 70,
@@ -2739,6 +2875,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 99792,
+          "likes": 2295,
+          "comments": 279,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -2754,7 +2901,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-05T11:00:32+00:00",
       "discoveredAt": "2026-12-16T17:15:57.259Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "keynote",
       "novelty": 78,
@@ -2780,17 +2927,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       },
       "metrics": [
         {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 229026,
-          "likes": 5268,
-          "comments": 641,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 229026,
           "likes": 5268,
@@ -2866,6 +3002,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 229026,
+          "likes": 5268,
+          "comments": 641,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -2881,7 +3028,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-03T11:00:35+00:00",
       "discoveredAt": "2026-12-16T17:15:57.259Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "keynote",
       "novelty": 78,
@@ -2907,17 +3054,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       },
       "metrics": [
         {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 210084,
-          "likes": 4832,
-          "comments": 588,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 210084,
           "likes": 4832,
@@ -2993,6 +3129,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 210084,
+          "likes": 4832,
+          "comments": 588,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -3008,7 +3155,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-10-29T21:34:59+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -3098,6 +3245,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 147630,
+          "likes": 3395,
+          "comments": 413,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -3113,7 +3271,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-10-29T20:05:47+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -3203,6 +3361,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 241395,
+          "likes": 5552,
+          "comments": 676,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -3218,7 +3387,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-03T16:03:19+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -3243,17 +3412,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 139655,
-          "likes": 3212,
-          "comments": 391,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 140055,
@@ -3330,6 +3488,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 142501,
+          "likes": 3278,
+          "comments": 399,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -3345,7 +3514,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-22T11:00:28+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 70,
@@ -3447,6 +3616,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 57838,
+          "likes": 1330,
+          "comments": 162,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -3462,7 +3642,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-21T17:43:56+00:00",
       "discoveredAt": "2026-12-21T23:02:19.036Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -3487,17 +3667,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T17:02:21.709Z",
-          "views": 45928,
-          "likes": 998,
-          "comments": 111,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 63789,
@@ -3574,6 +3743,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 139214,
+          "likes": 3202,
+          "comments": 390,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -3589,7 +3769,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-19T15:00:10+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -3678,6 +3858,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 195255,
+          "likes": 4491,
+          "comments": 547,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -3693,7 +3884,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-18T19:47:03+00:00",
       "discoveredAt": "2026-12-18T23:43:25.098Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -3718,17 +3909,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 79043,
-          "likes": 1818,
-          "comments": 221,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 80998,
@@ -3805,6 +3985,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 90325,
+          "likes": 2077,
+          "comments": 253,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -3820,7 +4011,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-18T15:30:38+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -3910,6 +4101,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 190837,
+          "likes": 4389,
+          "comments": 534,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -3925,7 +4127,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-17T18:00:20+00:00",
       "discoveredAt": "2026-12-17T19:01:10.185Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -3950,17 +4152,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 159797,
-          "likes": 3675,
-          "comments": 447,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 162507,
@@ -4037,6 +4228,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 176370,
+          "likes": 4057,
+          "comments": 494,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -4052,7 +4254,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-17T05:00:10+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 70,
@@ -4154,6 +4356,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 70461,
+          "likes": 1621,
+          "comments": 197,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -4169,7 +4382,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-15T22:53:39+00:00",
       "discoveredAt": "2026-12-17T13:09:07.357Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -4195,17 +4408,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 146013,
-          "likes": 3358,
-          "comments": 409,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 147602,
@@ -4282,6 +4484,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 156282,
+          "likes": 3594,
+          "comments": 438,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -4297,7 +4510,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-15T17:00:28+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 70,
@@ -4397,6 +4610,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 97803,
+          "likes": 2249,
+          "comments": 274,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -4412,7 +4636,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-14T13:00:26+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "marketRoundtable",
       "novelty": 70,
@@ -4500,6 +4724,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 87182,
+          "likes": 2005,
+          "comments": 244,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -4515,7 +4750,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-09T15:00:33+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -4604,6 +4839,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 253075,
+          "likes": 5821,
+          "comments": 709,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -4619,7 +4865,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-08T15:30:13+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -4707,6 +4953,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 208998,
+          "likes": 4807,
+          "comments": 585,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -4722,7 +4979,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-30T15:30:38+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -4810,6 +5067,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 301411,
+          "likes": 6932,
+          "comments": 844,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -4825,7 +5093,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-24T22:21:16+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -4914,6 +5182,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 274890,
+          "likes": 6322,
+          "comments": 770,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -4929,7 +5208,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-24T13:00:22+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -4953,17 +5232,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 157290,
-          "likes": 3618,
-          "comments": 440,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 157290,
@@ -5040,6 +5308,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 157290,
+          "likes": 3618,
+          "comments": 440,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -5055,7 +5334,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-16T13:00:04+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "marketRoundtable",
       "novelty": 70,
@@ -5143,6 +5422,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 104328,
+          "likes": 2400,
+          "comments": 292,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -5158,7 +5448,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-09T14:30:48+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -5248,6 +5538,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 255360,
+          "likes": 5873,
+          "comments": 715,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -5263,7 +5564,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-10-30T20:16:48+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -5353,6 +5654,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 217455,
+          "likes": 5001,
+          "comments": 609,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -5368,7 +5680,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-10-26T20:22:45+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -5458,6 +5770,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 283290,
+          "likes": 6516,
+          "comments": 793,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -5473,7 +5796,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-10-06T18:01:00+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -5562,6 +5885,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 233772,
+          "likes": 5377,
+          "comments": 655,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -5577,7 +5911,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-09-25T17:24:48+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -5667,6 +6001,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 139650,
+          "likes": 3212,
+          "comments": 391,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -5682,7 +6027,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-08-21T14:30:35+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -5771,6 +6116,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 131376,
+          "likes": 3022,
+          "comments": 368,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -5786,7 +6142,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-08-11T14:30:29+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -5876,6 +6232,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 177744,
+          "likes": 4088,
+          "comments": 498,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -5891,7 +6258,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-06-30T14:30:33+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -5980,6 +6347,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 154560,
+          "likes": 3555,
+          "comments": 433,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -5995,7 +6373,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-21T16:00:18+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "founderInterview",
       "novelty": 78,
@@ -6084,6 +6462,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 70774,
+          "likes": 1628,
+          "comments": 198,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -6099,7 +6488,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-17T14:00:20+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "founderInterview",
       "novelty": 78,
@@ -6189,6 +6578,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 104310,
+          "likes": 2399,
+          "comments": 292,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -6204,7 +6604,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-17T02:10:23+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "founderInterview",
       "novelty": 78,
@@ -6294,6 +6694,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 76370,
+          "likes": 1757,
+          "comments": 214,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -6309,7 +6720,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-15T21:45:59+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "founderInterview",
       "novelty": 78,
@@ -6399,6 +6810,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 151800,
+          "likes": 3491,
+          "comments": 425,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -6414,7 +6836,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-08T16:00:27+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "founderInterview",
       "novelty": 78,
@@ -6504,6 +6926,78 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 165047,
+          "likes": 3796,
+          "comments": 462,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
+        }
+      ]
+    },
+    {
+      "id": "lex-fridman-i69vOaulJDc",
+      "title": "Claude Opus vs Astra vs Neon - Anthropic team on competitors | Lex Fridman",
+      "person": "Lex Fridman",
+      "investor": "",
+      "sourceId": "lex-fridman",
+      "domain": "AI",
+      "platform": "YouTube",
+      "originalUrl": "https://www.youtube.com/watch?v=i69vOaulJDc",
+      "linkStatus": "verified",
+      "publishedAt": "2026-12-23T21:00:12+00:00",
+      "discoveredAt": "2026-12-24T00:23:44.146Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
+      "durationMin": 0,
+      "contentType": "founderInterview",
+      "novelty": 78,
+      "editorBoost": 3,
+      "thumbnail": "https://i2.ytimg.com/vi/i69vOaulJDc/hqdefault.jpg",
+      "summary": "科技信号，来自 Lex Fridman：Claude Opus vs Astra vs Neon - Anthropic team on competitors | Lex Fridman",
+      "topics": [
+        "AI Research",
+        "Founders",
+        "Robotics",
+        "Foundation Models"
+      ],
+      "assets": [
+        "OpenAI",
+        "Tesla"
+      ],
+      "relevance": 72,
+      "quality": {
+        "metrics": "estimated",
+        "transcript": "not_connected",
+        "summary": "title_based",
+        "sourceVerified": true
+      },
+      "metrics": [
+        {
+          "at": "2026-12-23T18:23:47.287Z",
+          "views": 143808,
+          "likes": 3124,
+          "comments": 347,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 199733,
+          "likes": 4594,
+          "comments": 559,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -6519,7 +7013,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-23T17:00:12+00:00",
       "discoveredAt": "2026-12-23T19:00:24.450Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "founderInterview",
       "novelty": 78,
@@ -6565,6 +7059,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 292955,
+          "likes": 6738,
+          "comments": 820,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -6580,7 +7085,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-23T13:00:12+00:00",
       "discoveredAt": "2026-12-23T19:00:24.450Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "founderInterview",
       "novelty": 78,
@@ -6626,12 +7131,23 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 440211,
+          "likes": 10125,
+          "comments": 1233,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
     {
       "id": "lex-fridman-e7MRM8HnXQM",
-      "title": "How AI swarms solve hard problems | Anthropic Engineering & Claude Code Team and Lex Fridman",
+      "title": "Emergent behavior of AI swarms | Anthropic Engineering & Claude Code Team and Lex Fridman",
       "person": "Lex Fridman",
       "investor": "",
       "sourceId": "lex-fridman",
@@ -6641,13 +7157,13 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-23T01:00:10+00:00",
       "discoveredAt": "2026-12-23T02:23:08.735Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "founderInterview",
       "novelty": 78,
       "editorBoost": 3,
       "thumbnail": "https://i2.ytimg.com/vi/e7MRM8HnXQM/hqdefault.jpg",
-      "summary": "科技信号，来自 Lex Fridman：How AI swarms solve hard problems | Anthropic Engineering & Claude Code Team and Lex Fridman",
+      "summary": "科技信号，来自 Lex Fridman：Emergent behavior of AI swarms | Anthropic Engineering & Claude Code Team and Lex Fridman",
       "topics": [
         "AI Research",
         "Founders",
@@ -6709,12 +7225,23 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 545444,
+          "likes": 12545,
+          "comments": 1527,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
     {
       "id": "lex-fridman-PctrnDJxqhs",
-      "title": "Same code in 30 programming languages - which is best? | Anthropic Engineering Team and Lex Fridman",
+      "title": "Programming languages compared by Claude Code creator | Anthropic Engineering Team and Lex Fridman",
       "person": "Lex Fridman",
       "investor": "",
       "sourceId": "lex-fridman",
@@ -6724,13 +7251,13 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-22T21:00:13+00:00",
       "discoveredAt": "2026-12-22T21:28:58.659Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "founderInterview",
       "novelty": 78,
       "editorBoost": 3,
       "thumbnail": "https://i1.ytimg.com/vi/PctrnDJxqhs/hqdefault.jpg",
-      "summary": "科技信号，来自 Lex Fridman：Same code in 30 programming languages - which is best? | Anthropic Engineering Team and Lex Fridman",
+      "summary": "科技信号，来自 Lex Fridman：Programming languages compared by Claude Code creator | Anthropic Engineering Team and Lex Fridman",
       "topics": [
         "AI Research",
         "Founders",
@@ -6803,12 +7330,23 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 668130,
+          "likes": 15367,
+          "comments": 1871,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
     {
       "id": "lex-fridman-Cj7aSNp1ITQ",
-      "title": "Claude Code creator explains how he programs today | Anthropic Engineering Team and Lex Fridman",
+      "title": "How Claude Code creator programs | Anthropic Engineering Team and Lex Fridman",
       "person": "Lex Fridman",
       "investor": "",
       "sourceId": "lex-fridman",
@@ -6818,13 +7356,13 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-22T17:00:14+00:00",
       "discoveredAt": "2026-12-22T21:28:58.659Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "founderInterview",
       "novelty": 78,
       "editorBoost": 3,
       "thumbnail": "https://i4.ytimg.com/vi/Cj7aSNp1ITQ/hqdefault.jpg",
-      "summary": "科技信号，来自 Lex Fridman：Claude Code creator explains how he programs today | Anthropic Engineering Team and Lex Fridman",
+      "summary": "科技信号，来自 Lex Fridman：How Claude Code creator programs | Anthropic Engineering Team and Lex Fridman",
       "topics": [
         "AI Research",
         "Founders",
@@ -6897,117 +7435,12 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
-        }
-      ]
-    },
-    {
-      "id": "lex-fridman-Gr9V7Dn0FME",
-      "title": "Claude Code creator explains the history of programming | Anthropic Engineering Team and Lex Fridman",
-      "person": "Lex Fridman",
-      "investor": "",
-      "sourceId": "lex-fridman",
-      "domain": "AI",
-      "platform": "YouTube",
-      "originalUrl": "https://www.youtube.com/watch?v=Gr9V7Dn0FME",
-      "linkStatus": "verified",
-      "publishedAt": "2026-12-22T05:00:12+00:00",
-      "discoveredAt": "2026-12-22T06:45:31.711Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
-      "durationMin": 0,
-      "contentType": "founderInterview",
-      "novelty": 78,
-      "editorBoost": 3,
-      "thumbnail": "https://i4.ytimg.com/vi/Gr9V7Dn0FME/hqdefault.jpg",
-      "summary": "科技信号，来自 Lex Fridman：Claude Code creator explains the history of programming | Anthropic Engineering Team and Lex Fridman",
-      "topics": [
-        "AI Research",
-        "Founders",
-        "Robotics",
-        "Foundation Models"
-      ],
-      "assets": [
-        "OpenAI",
-        "Tesla"
-      ],
-      "relevance": 72,
-      "quality": {
-        "metrics": "estimated",
-        "transcript": "not_connected",
-        "summary": "title_based",
-        "sourceVerified": true
-      },
-      "metrics": [
-        {
-          "at": "2026-12-22T00:45:34.070Z",
-          "views": 73379,
-          "likes": 1594,
-          "comments": 177,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
         },
         {
-          "at": "2026-12-22T06:45:31.711Z",
-          "views": 101915,
-          "likes": 2344,
-          "comments": 285,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-22T15:53:46.204Z",
-          "views": 248898,
-          "likes": 5725,
-          "comments": 697,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-22T21:28:58.659Z",
-          "views": 287611,
-          "likes": 6615,
-          "comments": 805,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T02:23:08.735Z",
-          "views": 312461,
-          "likes": 7187,
-          "comments": 875,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T11:30:18.513Z",
-          "views": 346817,
-          "likes": 7977,
-          "comments": 971,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T19:00:24.450Z",
-          "views": 368289,
-          "likes": 8471,
-          "comments": 1031,
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 646553,
+          "likes": 14871,
+          "comments": 1810,
           "xReposts": 0,
           "xQuotes": 0,
           "xBookmarks": 0,
@@ -7028,7 +7461,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-14T17:00:15+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "founderInterview",
       "novelty": 86,
@@ -7119,6 +7552,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 413725,
+          "likes": 9516,
+          "comments": 1158,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -7134,7 +7578,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-14T15:00:15+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 78,
@@ -7236,6 +7680,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 355203,
+          "likes": 8170,
+          "comments": 995,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -7251,7 +7706,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-16T21:42:28+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 70,
@@ -7352,6 +7807,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 69644,
+          "likes": 1602,
+          "comments": 195,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -7367,7 +7833,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-09T22:42:01+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 70,
@@ -7468,6 +7934,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 78839,
+          "likes": 1813,
+          "comments": 221,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -7483,7 +7960,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-08T23:12:49+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 70,
@@ -7584,6 +8061,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 107566,
+          "likes": 2474,
+          "comments": 301,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -7599,7 +8087,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-10-08T14:45:37+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -7689,6 +8177,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 255360,
+          "likes": 5873,
+          "comments": 715,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -7704,7 +8203,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-21T14:00:33+00:00",
       "discoveredAt": "2026-12-21T15:27:50.012Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -7727,17 +8226,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 16851,
-          "likes": 388,
-          "comments": 47,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 43239,
@@ -7814,6 +8302,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 76593,
+          "likes": 1762,
+          "comments": 214,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -7829,7 +8328,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-23T13:00:02+00:00",
       "discoveredAt": "2026-12-23T19:00:24.450Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "keynote",
       "novelty": 78,
@@ -7875,6 +8374,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 48730,
+          "likes": 1121,
+          "comments": 136,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -7890,7 +8400,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-22T16:00:16+00:00",
       "discoveredAt": "2026-12-22T21:28:58.659Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 70,
@@ -7980,6 +8490,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 40858,
+          "likes": 940,
+          "comments": 114,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -7995,7 +8516,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-20T16:00:27+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 70,
@@ -8096,6 +8617,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 65080,
+          "likes": 1497,
+          "comments": 182,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -8111,7 +8643,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-18T19:55:11+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 70,
@@ -8213,6 +8745,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 101902,
+          "likes": 2344,
+          "comments": 285,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -8228,7 +8771,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-18T15:00:13+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 70,
@@ -8328,6 +8871,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 66399,
+          "likes": 1527,
+          "comments": 186,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -8343,7 +8897,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-18T08:09:52+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -8368,17 +8922,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 111298,
-          "likes": 2560,
-          "comments": 312,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 113586,
@@ -8455,6 +8998,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 124898,
+          "likes": 2873,
+          "comments": 350,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -8470,7 +9024,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-17T22:31:11+00:00",
       "discoveredAt": "2026-12-17T23:38:43.164Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -8495,17 +9049,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 105326,
-          "likes": 2422,
-          "comments": 295,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 107218,
@@ -8582,6 +9125,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 116806,
+          "likes": 2687,
+          "comments": 327,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -8597,7 +9151,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-17T20:03:30+00:00",
       "discoveredAt": "2026-12-17T23:38:43.164Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -8621,17 +9175,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 131957,
-          "likes": 3035,
-          "comments": 369,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 134254,
@@ -8708,6 +9251,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 145952,
+          "likes": 3357,
+          "comments": 409,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -8723,7 +9277,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-17T10:30:36+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 70,
@@ -8824,6 +9378,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 67399,
+          "likes": 1550,
+          "comments": 189,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -8839,7 +9404,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-16T22:58:46+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -8863,17 +9428,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 174529,
-          "likes": 4014,
-          "comments": 489,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 176912,
@@ -8950,6 +9504,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 189526,
+          "likes": 4359,
+          "comments": 531,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -8965,7 +9530,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-16T22:58:20+00:00",
       "discoveredAt": "2026-12-17T13:09:07.357Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -8990,17 +9555,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 121443,
-          "likes": 2793,
-          "comments": 340,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 123101,
@@ -9077,6 +9631,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 131877,
+          "likes": 3033,
+          "comments": 369,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -9092,7 +9657,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-16T20:47:30+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -9117,17 +9682,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 203271,
-          "likes": 4675,
-          "comments": 569,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 205984,
@@ -9204,6 +9758,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 220395,
+          "likes": 5069,
+          "comments": 617,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -9219,7 +9784,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-16T16:08:53+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -9242,17 +9807,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 182339,
-          "likes": 4194,
-          "comments": 511,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 184663,
@@ -9329,6 +9883,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 197086,
+          "likes": 4533,
+          "comments": 552,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -9344,7 +9909,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-16T15:00:27+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 70,
@@ -9444,6 +10009,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 59250,
+          "likes": 1363,
+          "comments": 166,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -9459,7 +10035,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-16T07:07:45+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -9482,17 +10058,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 114785,
-          "likes": 2640,
-          "comments": 321,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 116128,
@@ -9569,6 +10134,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 123396,
+          "likes": 2838,
+          "comments": 346,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -9584,7 +10160,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-15T19:54:51+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -9607,17 +10183,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 153232,
-          "likes": 3524,
-          "comments": 429,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 154858,
@@ -9694,6 +10259,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 163768,
+          "likes": 3767,
+          "comments": 459,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -9709,7 +10285,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-15T18:25:42+00:00",
       "discoveredAt": "2026-12-17T13:09:07.357Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -9734,17 +10310,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 97562,
-          "likes": 2244,
-          "comments": 273,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 98584,
@@ -9821,6 +10386,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 104197,
+          "likes": 2397,
+          "comments": 292,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -9836,7 +10412,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-10T14:00:10+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 86,
@@ -9926,6 +10502,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 727190,
+          "likes": 16725,
+          "comments": 2036,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -9941,7 +10528,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-08T17:00:03+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 70,
@@ -10041,6 +10628,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 110666,
+          "likes": 2545,
+          "comments": 310,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -10056,7 +10654,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-01T17:00:11+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 70,
@@ -10157,6 +10755,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 72698,
+          "likes": 1672,
+          "comments": 204,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -10172,7 +10781,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-24T22:21:25+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -10261,6 +10870,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 205590,
+          "likes": 4729,
+          "comments": 576,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -10276,7 +10896,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-11T15:00:36+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 70,
@@ -10376,6 +10996,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 101430,
+          "likes": 2333,
+          "comments": 284,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -10391,7 +11022,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-10-28T10:47:53+00:00",
       "discoveredAt": "2026-12-16T17:15:57.259Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "keynote",
       "novelty": 78,
@@ -10416,17 +11047,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 170478,
-          "likes": 3921,
-          "comments": 477,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 170478,
@@ -10503,6 +11123,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 170478,
+          "likes": 3921,
+          "comments": 477,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -10518,7 +11149,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-10-08T14:30:03+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -10608,6 +11239,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 148764,
+          "likes": 3422,
+          "comments": 417,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -10623,7 +11265,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-08-18T14:30:10+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -10713,6 +11355,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 282072,
+          "likes": 6488,
+          "comments": 790,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -10728,7 +11381,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-18T12:00:02+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "podcast",
       "novelty": 86,
@@ -10819,6 +11472,101 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 133419,
+          "likes": 3069,
+          "comments": 374,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
+        }
+      ]
+    },
+    {
+      "id": "yahoo-finance-sOi1iQNYLSE",
+      "title": "Market Hang panel on Jensen Huang's apology tour | Market Hang",
+      "person": "Warren Buffett",
+      "investor": "Warren Buffett",
+      "sourceId": "yahoo-finance",
+      "domain": "Investing",
+      "platform": "YouTube",
+      "originalUrl": "https://www.youtube.com/watch?v=sOi1iQNYLSE",
+      "linkStatus": "verified",
+      "publishedAt": "2026-12-23T19:56:52+00:00",
+      "discoveredAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
+      "durationMin": 0,
+      "contentType": "investorInterview",
+      "novelty": 78,
+      "editorBoost": 3,
+      "thumbnail": "https://i4.ytimg.com/vi/sOi1iQNYLSE/hqdefault.jpg",
+      "summary": "投资观点信号，来自 Yahoo Finance：Market Hang panel on Jensen Huang's apology tour | Market Hang",
+      "topics": [
+        "Markets",
+        "Technology Investing",
+        "Macro"
+      ],
+      "assets": [
+        "NVDA",
+        "TSLA",
+        "BRK"
+      ],
+      "relevance": 58,
+      "quality": {
+        "metrics": "estimated",
+        "transcript": "not_connected",
+        "summary": "title_based",
+        "sourceVerified": true
+      },
+      "investment": {
+        "direction": "科技成长",
+        "stance": "公开观点",
+        "horizon": "长期跟踪",
+        "conviction": 85,
+        "riskTone": "热度为估算，需接 YouTube API 校准",
+        "thesis": [
+          "已通过主题相关性过滤",
+          "保留原视频直达链接",
+          "适合作为今日情报入口"
+        ]
+      },
+      "metrics": [
+        {
+          "at": "2026-12-23T13:00:27.190Z",
+          "views": 176855,
+          "likes": 3842,
+          "comments": 427,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-23T19:00:24.450Z",
+          "views": 245632,
+          "likes": 5650,
+          "comments": 688,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 245632,
+          "likes": 5650,
+          "comments": 688,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -10834,7 +11582,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-23T17:14:42+00:00",
       "discoveredAt": "2026-12-23T19:00:24.450Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 78,
@@ -10893,159 +11641,12 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
-        }
-      ]
-    },
-    {
-      "id": "bloomberg-wx11nrnjNbo",
-      "title": "Bostic Says Fed Could Hike Rates 2-3 More Times",
-      "person": "Market leaders",
-      "investor": "Market leaders",
-      "sourceId": "bloomberg",
-      "domain": "Investing",
-      "platform": "YouTube",
-      "originalUrl": "https://www.youtube.com/watch?v=wx11nrnjNbo",
-      "linkStatus": "verified",
-      "publishedAt": "2026-12-23T14:49:46+00:00",
-      "discoveredAt": "2026-12-23T19:00:24.450Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
-      "durationMin": 0,
-      "contentType": "investorInterview",
-      "novelty": 78,
-      "editorBoost": 3,
-      "thumbnail": "https://i4.ytimg.com/vi/wx11nrnjNbo/hqdefault.jpg",
-      "summary": "投资观点信号，来自 Bloomberg Television：Bostic Says Fed Could Hike Rates 2-3 More Times",
-      "topics": [
-        "Markets",
-        "Technology Investing",
-        "Macro",
-        "全球宏观"
-      ],
-      "assets": [
-        "NVDA",
-        "MSFT",
-        "BTC"
-      ],
-      "relevance": 58,
-      "quality": {
-        "metrics": "estimated",
-        "transcript": "not_connected",
-        "summary": "title_based",
-        "sourceVerified": true
-      },
-      "investment": {
-        "direction": "全球宏观",
-        "stance": "公开观点",
-        "horizon": "长期跟踪",
-        "conviction": 85,
-        "riskTone": "热度为估算，需接 YouTube API 校准",
-        "thesis": [
-          "已通过主题相关性过滤",
-          "保留原视频直达链接",
-          "适合作为今日情报入口"
-        ]
-      },
-      "metrics": [
-        {
-          "at": "2026-12-23T13:00:27.190Z",
-          "views": 42236,
-          "likes": 917,
-          "comments": 102,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
         },
         {
-          "at": "2026-12-23T19:00:24.450Z",
-          "views": 58661,
-          "likes": 1349,
-          "comments": 164,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        }
-      ]
-    },
-    {
-      "id": "bloomberg-aAa81Dg8DVQ",
-      "title": "What China Is Doing to Save Its Stock Market",
-      "person": "Market leaders",
-      "investor": "Market leaders",
-      "sourceId": "bloomberg",
-      "domain": "Investing",
-      "platform": "YouTube",
-      "originalUrl": "https://www.youtube.com/watch?v=aAa81Dg8DVQ",
-      "linkStatus": "verified",
-      "publishedAt": "2026-12-23T09:15:27+00:00",
-      "discoveredAt": "2026-12-23T11:30:18.513Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
-      "durationMin": 0,
-      "contentType": "investorInterview",
-      "novelty": 78,
-      "editorBoost": 3,
-      "thumbnail": "https://i2.ytimg.com/vi/aAa81Dg8DVQ/hqdefault.jpg",
-      "summary": "投资观点信号，来自 Bloomberg Television：What China Is Doing to Save Its Stock Market",
-      "topics": [
-        "Markets",
-        "Technology Investing",
-        "Macro"
-      ],
-      "assets": [
-        "NVDA",
-        "MSFT",
-        "BTC"
-      ],
-      "relevance": 58,
-      "quality": {
-        "metrics": "estimated",
-        "transcript": "not_connected",
-        "summary": "title_based",
-        "sourceVerified": true
-      },
-      "investment": {
-        "direction": "科技成长",
-        "stance": "公开观点",
-        "horizon": "长期跟踪",
-        "conviction": 85,
-        "riskTone": "热度为估算，需接 YouTube API 校准",
-        "thesis": [
-          "已通过主题相关性过滤",
-          "保留原视频直达链接",
-          "适合作为今日情报入口"
-        ]
-      },
-      "metrics": [
-        {
-          "at": "2026-12-23T05:30:21.428Z",
-          "views": 46280,
-          "likes": 1005,
-          "comments": 112,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T11:30:18.513Z",
-          "views": 64278,
-          "likes": 1478,
-          "comments": 180,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T19:00:24.450Z",
-          "views": 129569,
-          "likes": 2980,
-          "comments": 363,
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 86955,
+          "likes": 2000,
+          "comments": 243,
           "xReposts": 0,
           "xQuotes": 0,
           "xBookmarks": 0,
@@ -11066,7 +11667,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-23T05:00:12+00:00",
       "discoveredAt": "2026-12-23T11:30:18.513Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "founderInterview",
       "novelty": 78,
@@ -11124,6 +11725,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 328014,
+          "likes": 7544,
+          "comments": 918,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -11139,7 +11751,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-22T13:00:14+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "founderInterview",
       "novelty": 78,
@@ -11229,74 +11841,12 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
-        }
-      ]
-    },
-    {
-      "id": "yahoo-finance-sOi1iQNYLSE",
-      "title": "Market Hang (12:30–1:30 p.m. ET)",
-      "person": "Warren Buffett",
-      "investor": "Warren Buffett",
-      "sourceId": "yahoo-finance",
-      "domain": "Investing",
-      "platform": "YouTube",
-      "originalUrl": "https://www.youtube.com/watch?v=sOi1iQNYLSE",
-      "linkStatus": "verified",
-      "publishedAt": "2026-12-22T01:49:09+00:00",
-      "discoveredAt": "2026-12-23T19:00:24.450Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
-      "durationMin": 0,
-      "contentType": "investorInterview",
-      "novelty": 78,
-      "editorBoost": 3,
-      "thumbnail": "https://i4.ytimg.com/vi/sOi1iQNYLSE/hqdefault.jpg",
-      "summary": "投资观点信号，来自 Yahoo Finance：Market Hang (12:30–1:30 p.m. ET)",
-      "topics": [
-        "Markets",
-        "Technology Investing",
-        "Macro"
-      ],
-      "assets": [
-        "NVDA",
-        "TSLA",
-        "BRK"
-      ],
-      "relevance": 58,
-      "quality": {
-        "metrics": "estimated",
-        "transcript": "not_connected",
-        "summary": "title_based",
-        "sourceVerified": true
-      },
-      "investment": {
-        "direction": "科技成长",
-        "stance": "公开观点",
-        "horizon": "长期跟踪",
-        "conviction": 85,
-        "riskTone": "热度为估算，需接 YouTube API 校准",
-        "thesis": [
-          "已通过主题相关性过滤",
-          "保留原视频直达链接",
-          "适合作为今日情报入口"
-        ]
-      },
-      "metrics": [
-        {
-          "at": "2026-12-23T13:00:27.190Z",
-          "views": 176855,
-          "likes": 3842,
-          "comments": 427,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
         },
         {
-          "at": "2026-12-23T19:00:24.450Z",
-          "views": 245632,
-          "likes": 5650,
-          "comments": 688,
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 727594,
+          "likes": 16735,
+          "comments": 2037,
           "xReposts": 0,
           "xQuotes": 0,
           "xBookmarks": 0,
@@ -11317,7 +11867,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-21T20:12:36+00:00",
       "discoveredAt": "2026-12-21T23:02:19.036Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "podcast",
       "novelty": 78,
@@ -11343,17 +11893,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T17:02:21.711Z",
-          "views": 18194,
-          "likes": 395,
-          "comments": 44,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 25269,
@@ -11430,6 +11969,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 74786,
+          "likes": 1720,
+          "comments": 209,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -11445,7 +11995,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-16T19:10:05+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "founderInterview",
       "novelty": 86,
@@ -11535,6 +12085,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 281705,
+          "likes": 6479,
+          "comments": 789,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -11550,7 +12111,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-13T17:30:00+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "founderInterview",
       "novelty": 86,
@@ -11640,6 +12201,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 484874,
+          "likes": 11152,
+          "comments": 1358,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -11655,7 +12227,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-12T19:27:56+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "founderInterview",
       "novelty": 86,
@@ -11745,6 +12317,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 251275,
+          "likes": 5779,
+          "comments": 704,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -11760,7 +12343,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-11T17:21:32+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "founderInterview",
       "novelty": 86,
@@ -11850,6 +12433,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 465967,
+          "likes": 10717,
+          "comments": 1305,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -11865,7 +12459,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-10T20:55:14+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "founderInterview",
       "novelty": 86,
@@ -11955,6 +12549,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 499370,
+          "likes": 11486,
+          "comments": 1398,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -11970,7 +12575,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-10T17:03:37+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "podcast",
       "novelty": 78,
@@ -11996,17 +12601,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 176823,
-          "likes": 4067,
-          "comments": 495,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 177722,
@@ -12083,6 +12677,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 183031,
+          "likes": 4210,
+          "comments": 512,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -12098,7 +12703,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-05-18T20:44:21+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 78,
@@ -12200,6 +12805,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 199080,
+          "likes": 4579,
+          "comments": 557,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -12215,7 +12831,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-17T15:40:28+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 70,
@@ -12316,6 +12932,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 103873,
+          "likes": 2389,
+          "comments": 291,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -12331,7 +12958,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-17T15:23:28+00:00",
       "discoveredAt": "2026-12-17T19:01:10.185Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 78,
@@ -12369,17 +12996,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         ]
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 161477,
-          "likes": 3714,
-          "comments": 452,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 164128,
@@ -12456,6 +13072,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 177764,
+          "likes": 4089,
+          "comments": 498,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -12471,7 +13098,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-15T20:55:48+00:00",
       "discoveredAt": "2026-12-17T13:09:07.357Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -12495,17 +13122,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 148894,
-          "likes": 3425,
-          "comments": 417,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 150488,
@@ -12582,6 +13198,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 159211,
+          "likes": 3662,
+          "comments": 446,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -12597,7 +13224,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-14T10:37:06+00:00",
       "discoveredAt": "2026-12-16T17:15:57.259Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -12622,17 +13249,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 142839,
-          "likes": 3285,
-          "comments": 400,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 144020,
@@ -12709,6 +13325,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 150684,
+          "likes": 3466,
+          "comments": 422,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -12724,7 +13351,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-05T01:44:53+00:00",
       "discoveredAt": "2026-12-17T13:09:07.357Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 78,
@@ -12762,17 +13389,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         ]
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 249268,
-          "likes": 5733,
-          "comments": 698,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 250052,
@@ -12849,6 +13465,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 254824,
+          "likes": 5861,
+          "comments": 714,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -12864,7 +13491,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-24T22:21:20+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -12953,6 +13580,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 244860,
+          "likes": 5632,
+          "comments": 686,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -12968,7 +13606,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-11T19:17:10+00:00",
       "discoveredAt": "2026-12-17T13:09:07.357Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -12992,17 +13630,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 138180,
-          "likes": 3178,
-          "comments": 387,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 138180,
@@ -13079,6 +13706,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 138180,
+          "likes": 3178,
+          "comments": 387,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -13094,7 +13732,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-10T21:50:44+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "founderInterview",
       "novelty": 78,
@@ -13183,6 +13821,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 133670,
+          "likes": 3074,
+          "comments": 374,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -13198,7 +13847,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-01T18:46:00+00:00",
       "discoveredAt": "2026-12-16T17:15:57.259Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 78,
@@ -13235,17 +13884,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         ]
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 119901,
-          "likes": 2758,
-          "comments": 336,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 120206,
@@ -13322,6 +13960,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 122089,
+          "likes": 2808,
+          "comments": 342,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -13337,7 +13986,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-05T20:20:08+00:00",
       "discoveredAt": "2026-12-16T17:15:57.259Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 78,
@@ -13375,17 +14024,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         ]
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 116508,
-          "likes": 2680,
-          "comments": 326,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 116508,
@@ -13462,6 +14100,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 116508,
+          "likes": 2680,
+          "comments": 326,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -13477,7 +14126,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-21T19:00:34+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 86,
@@ -13566,6 +14215,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 763588,
+          "likes": 17563,
+          "comments": 2138,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -13581,7 +14241,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-17T18:00:28+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 86,
@@ -13670,6 +14330,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 525356,
+          "likes": 12083,
+          "comments": 1471,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -13685,7 +14356,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-14T21:03:59+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 86,
@@ -13774,6 +14445,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 399062,
+          "likes": 9178,
+          "comments": 1117,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -13789,7 +14471,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-03T22:46:23+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "keynote",
       "novelty": 78,
@@ -13814,17 +14496,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 133539,
-          "likes": 3071,
-          "comments": 374,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 133928,
@@ -13901,6 +14572,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 136308,
+          "likes": 3135,
+          "comments": 382,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -13916,7 +14598,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-03T16:37:53+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -13940,17 +14622,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 163857,
-          "likes": 3769,
-          "comments": 459,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 164327,
@@ -14027,6 +14698,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 167201,
+          "likes": 3846,
+          "comments": 468,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -14042,7 +14724,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-24T14:57:54+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "podcast",
       "novelty": 78,
@@ -14130,33 +14812,117 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 211680,
+          "likes": 4869,
+          "comments": 593,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
     {
-      "id": "coindesk-hMNusT6Zzlg",
-      "title": "Quantum Fears Sent BTC to Two-Year Low Near $40K; Why ZCash Is the ‘Best Performing’ in 2026",
+      "id": "bloomberg-iQtaB5G0HUk",
+      "title": "Wall Street Weighs Fed Rate Outlook",
+      "person": "Market leaders",
+      "investor": "Market leaders",
+      "sourceId": "bloomberg",
+      "domain": "Investing",
+      "platform": "YouTube",
+      "originalUrl": "https://www.youtube.com/watch?v=iQtaB5G0HUk",
+      "linkStatus": "verified",
+      "publishedAt": "2026-12-23T20:55:08+00:00",
+      "discoveredAt": "2026-12-24T00:23:44.146Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
+      "durationMin": 0,
+      "contentType": "investorInterview",
+      "novelty": 78,
+      "editorBoost": 3,
+      "thumbnail": "https://i2.ytimg.com/vi/iQtaB5G0HUk/hqdefault.jpg",
+      "summary": "投资观点信号，来自 Bloomberg Television：Wall Street Weighs Fed Rate Outlook",
+      "topics": [
+        "Markets",
+        "Technology Investing",
+        "Macro",
+        "全球宏观"
+      ],
+      "assets": [
+        "NVDA",
+        "MSFT",
+        "BTC"
+      ],
+      "relevance": 44,
+      "quality": {
+        "metrics": "estimated",
+        "transcript": "not_connected",
+        "summary": "title_based",
+        "sourceVerified": true
+      },
+      "investment": {
+        "direction": "全球宏观",
+        "stance": "公开观点",
+        "horizon": "长期跟踪",
+        "conviction": 71,
+        "riskTone": "热度为估算，需接 YouTube API 校准",
+        "thesis": [
+          "已通过主题相关性过滤",
+          "保留原视频直达链接",
+          "适合作为今日情报入口"
+        ]
+      },
+      "metrics": [
+        {
+          "at": "2026-12-23T18:23:47.290Z",
+          "views": 58320,
+          "likes": 1267,
+          "comments": 141,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 81000,
+          "likes": 1863,
+          "comments": 227,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
+        }
+      ]
+    },
+    {
+      "id": "coindesk-tP7pbHB_eaI",
+      "title": "Why Ether Beats Hyperliquid in 2027",
       "person": "Crypto leaders",
       "investor": "",
       "sourceId": "coindesk",
       "domain": "Crypto",
       "platform": "YouTube",
-      "originalUrl": "https://www.youtube.com/watch?v=hMNusT6Zzlg",
+      "originalUrl": "https://www.youtube.com/watch?v=tP7pbHB_eaI",
       "linkStatus": "verified",
-      "publishedAt": "2026-12-07T19:36:31+00:00",
-      "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "publishedAt": "2026-12-23T19:51:00+00:00",
+      "discoveredAt": "2026-12-24T00:23:44.146Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "podcast",
       "novelty": 78,
       "editorBoost": 3,
-      "thumbnail": "https://i1.ytimg.com/vi/hMNusT6Zzlg/hqdefault.jpg",
-      "summary": "链上与加密信号，来自 CoinDesk：Quantum Fears Sent BTC to Two-Year Low Near $40K; Why ZCash Is the ‘Best Performing’ in 2026",
+      "thumbnail": "https://i1.ytimg.com/vi/tP7pbHB_eaI/hqdefault.jpg",
+      "summary": "链上与加密信号，来自 CoinDesk：Why Ether Beats Hyperliquid in 2027",
       "topics": [
         "Crypto Markets",
         "Regulation",
-        "Institutions",
-        "Bitcoin"
+        "Institutions"
       ],
       "assets": [
         "BTC",
@@ -14172,10 +14938,10 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       },
       "metrics": [
         {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 202984,
-          "likes": 4669,
-          "comments": 568,
+          "at": "2026-12-23T18:23:47.289Z",
+          "views": 34158,
+          "likes": 742,
+          "comments": 82,
           "xReposts": 0,
           "xQuotes": 0,
           "xBookmarks": 0,
@@ -14183,76 +14949,10 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "source": "estimated_baseline"
         },
         {
-          "at": "2026-12-21T23:02:19.036Z",
-          "views": 203771,
-          "likes": 4687,
-          "comments": 571,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-22T06:45:31.711Z",
-          "views": 204554,
-          "likes": 4705,
-          "comments": 573,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-22T15:53:46.204Z",
-          "views": 205460,
-          "likes": 4726,
-          "comments": 575,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-22T21:28:58.659Z",
-          "views": 206002,
-          "likes": 4738,
-          "comments": 577,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T02:23:08.735Z",
-          "views": 206471,
-          "likes": 4749,
-          "comments": 578,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T11:30:18.513Z",
-          "views": 207327,
-          "likes": 4769,
-          "comments": 581,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T19:00:24.450Z",
-          "views": 208016,
-          "likes": 4784,
-          "comments": 582,
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 47441,
+          "likes": 1091,
+          "comments": 133,
           "xReposts": 0,
           "xQuotes": 0,
           "xBookmarks": 0,
@@ -14273,7 +14973,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-18T19:49:27+00:00",
       "discoveredAt": "2026-12-18T23:43:25.098Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -14296,17 +14996,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 74983,
-          "likes": 1725,
-          "comments": 210,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 76839,
@@ -14383,6 +15072,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 85693,
+          "likes": 1971,
+          "comments": 240,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -14398,7 +15098,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-03T15:00:07+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 70,
@@ -14498,49 +15198,75 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 90430,
+          "likes": 2080,
+          "comments": 253,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
     {
-      "id": "chainlink-ja7A34DugQQ",
-      "title": "The Asset Manager's Playbook | BlackRock, Fidelity, & Morgan Stanley at Link:NYC 2026",
-      "person": "Sergey Nazarov",
-      "investor": "",
-      "sourceId": "chainlink",
-      "domain": "Crypto",
+      "id": "ark-invest-JU3QGvDjq2k",
+      "title": "Don’t Count Out OpenAI In 2027 | The Brainstorm 163",
+      "person": "Cathie Wood",
+      "investor": "Cathie Wood",
+      "sourceId": "ark-invest",
+      "domain": "Investing",
       "platform": "YouTube",
-      "originalUrl": "https://www.youtube.com/watch?v=ja7A34DugQQ",
+      "originalUrl": "https://www.youtube.com/watch?v=JU3QGvDjq2k",
       "linkStatus": "verified",
-      "publishedAt": "2026-11-27T20:34:09+00:00",
-      "discoveredAt": "2026-12-17T13:09:07.357Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "publishedAt": "2026-12-23T21:35:34+00:00",
+      "discoveredAt": "2026-12-24T00:23:44.146Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
-      "contentType": "officialLaunch",
+      "contentType": "investorInterview",
       "novelty": 78,
       "editorBoost": 3,
-      "thumbnail": "https://i3.ytimg.com/vi/ja7A34DugQQ/hqdefault.jpg",
-      "summary": "链上与加密信号，来自 Chainlink：The Asset Manager's Playbook | BlackRock, Fidelity, & Morgan Stanley at Link:NYC 2026",
+      "thumbnail": "https://i3.ytimg.com/vi/JU3QGvDjq2k/hqdefault.jpg",
+      "summary": "投资观点信号，来自 ARK Invest：Don’t Count Out OpenAI In 2027 | The Brainstorm 163",
       "topics": [
-        "Oracles",
-        "Tokenization",
-        "Interop"
+        "AI 基建",
+        "应用层",
+        "Robotics",
+        "Foundation Models"
       ],
       "assets": [
-        "LINK"
+        "TSLA",
+        "NVDA",
+        "COIN"
       ],
-      "relevance": 42,
+      "relevance": 40,
       "quality": {
         "metrics": "estimated",
         "transcript": "not_connected",
         "summary": "title_based",
         "sourceVerified": true
       },
+      "investment": {
+        "direction": "科技成长",
+        "stance": "公开观点",
+        "horizon": "长期跟踪",
+        "conviction": 71,
+        "riskTone": "热度为估算，需接 YouTube API 校准",
+        "thesis": [
+          "已通过主题相关性过滤",
+          "保留原视频直达链接",
+          "适合作为今日情报入口"
+        ]
+      },
       "metrics": [
         {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 101750,
-          "likes": 2340,
-          "comments": 285,
+          "at": "2026-12-23T18:23:47.289Z",
+          "views": 19730,
+          "likes": 428,
+          "comments": 48,
           "xReposts": 0,
           "xQuotes": 0,
           "xBookmarks": 0,
@@ -14548,76 +15274,10 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "source": "estimated_baseline"
         },
         {
-          "at": "2026-12-21T23:02:19.036Z",
-          "views": 101961,
-          "likes": 2345,
-          "comments": 285,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-22T06:45:31.711Z",
-          "views": 102173,
-          "likes": 2350,
-          "comments": 286,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-22T15:53:46.204Z",
-          "views": 102420,
-          "likes": 2356,
-          "comments": 287,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-22T21:28:58.659Z",
-          "views": 102570,
-          "likes": 2359,
-          "comments": 287,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T02:23:08.735Z",
-          "views": 102648,
-          "likes": 2361,
-          "comments": 287,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T11:30:18.513Z",
-          "views": 102648,
-          "likes": 2361,
-          "comments": 287,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T19:00:24.450Z",
-          "views": 102648,
-          "likes": 2361,
-          "comments": 287,
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 27403,
+          "likes": 630,
+          "comments": 77,
           "xReposts": 0,
           "xQuotes": 0,
           "xBookmarks": 0,
@@ -14638,7 +15298,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-16T21:30:24+00:00",
       "discoveredAt": "2026-12-17T13:09:07.357Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 78,
@@ -14675,17 +15335,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         ]
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 144546,
-          "likes": 3325,
-          "comments": 405,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 146490,
@@ -14762,6 +15411,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 156802,
+          "likes": 3606,
+          "comments": 439,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -14777,7 +15437,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-09T21:00:35+00:00",
       "discoveredAt": "2026-12-17T13:09:07.357Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 78,
@@ -14814,17 +15474,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         ]
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 209515,
-          "likes": 4819,
-          "comments": 587,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 210493,
@@ -14901,6 +15550,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 216306,
+          "likes": 4975,
+          "comments": 606,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -14916,7 +15576,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-07T13:00:05+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "marketRoundtable",
       "novelty": 70,
@@ -15004,6 +15664,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 87559,
+          "likes": 2014,
+          "comments": 245,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -15019,7 +15690,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-19T20:31:41+00:00",
       "discoveredAt": "2026-12-16T17:15:57.259Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 78,
@@ -15056,17 +15727,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         ]
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 126084,
-          "likes": 2900,
-          "comments": 353,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 126084,
@@ -15143,6 +15803,236 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 126084,
+          "likes": 2900,
+          "comments": 353,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
+        }
+      ]
+    },
+    {
+      "id": "bloomberg-_mgFxrPydVA",
+      "title": "Daymond John & Kerim Kfuri on Supply Chain Management",
+      "person": "Market leaders",
+      "investor": "Market leaders",
+      "sourceId": "bloomberg",
+      "domain": "Investing",
+      "platform": "YouTube",
+      "originalUrl": "https://www.youtube.com/watch?v=_mgFxrPydVA",
+      "linkStatus": "verified",
+      "publishedAt": "2026-12-23T20:57:38+00:00",
+      "discoveredAt": "2026-12-24T00:23:44.146Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
+      "durationMin": 0,
+      "contentType": "investorInterview",
+      "novelty": 78,
+      "editorBoost": 3,
+      "thumbnail": "https://i4.ytimg.com/vi/_mgFxrPydVA/hqdefault.jpg",
+      "summary": "投资观点信号，来自 Bloomberg Television：Daymond John & Kerim Kfuri on Supply Chain Management",
+      "topics": [
+        "Markets",
+        "Technology Investing",
+        "Macro"
+      ],
+      "assets": [
+        "NVDA",
+        "MSFT",
+        "BTC"
+      ],
+      "relevance": 36,
+      "quality": {
+        "metrics": "estimated",
+        "transcript": "not_connected",
+        "summary": "title_based",
+        "sourceVerified": true
+      },
+      "investment": {
+        "direction": "科技成长",
+        "stance": "公开观点",
+        "horizon": "长期跟踪",
+        "conviction": 63,
+        "riskTone": "热度为估算，需接 YouTube API 校准",
+        "thesis": [
+          "已通过主题相关性过滤",
+          "保留原视频直达链接",
+          "适合作为今日情报入口"
+        ]
+      },
+      "metrics": [
+        {
+          "at": "2026-12-23T18:23:47.290Z",
+          "views": 62457,
+          "likes": 1357,
+          "comments": 151,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 86746,
+          "likes": 1995,
+          "comments": 243,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
+        }
+      ]
+    },
+    {
+      "id": "yahoo-finance-AxFTJKUvIEU",
+      "title": "The US vs. China AI War: Who Will Control the World's Tech Stack?",
+      "person": "Warren Buffett",
+      "investor": "Warren Buffett",
+      "sourceId": "yahoo-finance",
+      "domain": "Investing",
+      "platform": "YouTube",
+      "originalUrl": "https://www.youtube.com/watch?v=AxFTJKUvIEU",
+      "linkStatus": "verified",
+      "publishedAt": "2026-12-23T19:55:05+00:00",
+      "discoveredAt": "2026-12-24T00:23:44.146Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
+      "durationMin": 0,
+      "contentType": "investorInterview",
+      "novelty": 78,
+      "editorBoost": 3,
+      "thumbnail": "https://i2.ytimg.com/vi/AxFTJKUvIEU/hqdefault.jpg",
+      "summary": "投资观点信号，来自 Yahoo Finance：The US vs. China AI War: Who Will Control the World's Tech Stack?",
+      "topics": [
+        "Markets",
+        "Technology Investing",
+        "Macro"
+      ],
+      "assets": [
+        "NVDA",
+        "TSLA",
+        "BRK"
+      ],
+      "relevance": 36,
+      "quality": {
+        "metrics": "estimated",
+        "transcript": "not_connected",
+        "summary": "title_based",
+        "sourceVerified": true
+      },
+      "investment": {
+        "direction": "科技成长",
+        "stance": "公开观点",
+        "horizon": "长期跟踪",
+        "conviction": 63,
+        "riskTone": "热度为估算，需接 YouTube API 校准",
+        "thesis": [
+          "已通过主题相关性过滤",
+          "保留原视频直达链接",
+          "适合作为今日情报入口"
+        ]
+      },
+      "metrics": [
+        {
+          "at": "2026-12-23T18:23:47.289Z",
+          "views": 42720,
+          "likes": 928,
+          "comments": 103,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 59333,
+          "likes": 1365,
+          "comments": 166,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
+        }
+      ]
+    },
+    {
+      "id": "bloomberg-QWyCjpq67lI",
+      "title": "Data Centers More Than Just for AI: Cato’s Huddleston",
+      "person": "Market leaders",
+      "investor": "Market leaders",
+      "sourceId": "bloomberg",
+      "domain": "Investing",
+      "platform": "YouTube",
+      "originalUrl": "https://www.youtube.com/watch?v=QWyCjpq67lI",
+      "linkStatus": "verified",
+      "publishedAt": "2026-12-23T19:41:44+00:00",
+      "discoveredAt": "2026-12-24T00:23:44.146Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
+      "durationMin": 0,
+      "contentType": "investorInterview",
+      "novelty": 78,
+      "editorBoost": 3,
+      "thumbnail": "https://i2.ytimg.com/vi/QWyCjpq67lI/hqdefault.jpg",
+      "summary": "投资观点信号，来自 Bloomberg Television：Data Centers More Than Just for AI: Cato’s Huddleston",
+      "topics": [
+        "Markets",
+        "Technology Investing",
+        "Macro"
+      ],
+      "assets": [
+        "NVDA",
+        "MSFT",
+        "BTC"
+      ],
+      "relevance": 36,
+      "quality": {
+        "metrics": "estimated",
+        "transcript": "not_connected",
+        "summary": "title_based",
+        "sourceVerified": true
+      },
+      "investment": {
+        "direction": "科技成长",
+        "stance": "公开观点",
+        "horizon": "长期跟踪",
+        "conviction": 63,
+        "riskTone": "热度为估算，需接 YouTube API 校准",
+        "thesis": [
+          "已通过主题相关性过滤",
+          "保留原视频直达链接",
+          "适合作为今日情报入口"
+        ]
+      },
+      "metrics": [
+        {
+          "at": "2026-12-23T18:23:47.290Z",
+          "views": 79551,
+          "likes": 1728,
+          "comments": 192,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 110487,
+          "likes": 2541,
+          "comments": 309,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -15158,7 +16048,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-23T16:11:28+00:00",
       "discoveredAt": "2026-12-23T19:00:24.450Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 78,
@@ -15216,6 +16106,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 165356,
+          "likes": 3803,
+          "comments": 463,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -15231,7 +16132,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-23T14:31:43+00:00",
       "discoveredAt": "2026-12-23T19:00:24.450Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 78,
@@ -15290,181 +16191,12 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
-        }
-      ]
-    },
-    {
-      "id": "bloomberg-N-twJrZT2wc",
-      "title": "China Said to Mull Rare Earth Curbs Over US Chip Bill | The Pulse 12/23/2026",
-      "person": "Market leaders",
-      "investor": "Market leaders",
-      "sourceId": "bloomberg",
-      "domain": "Investing",
-      "platform": "YouTube",
-      "originalUrl": "https://www.youtube.com/watch?v=N-twJrZT2wc",
-      "linkStatus": "verified",
-      "publishedAt": "2026-12-23T10:52:58+00:00",
-      "discoveredAt": "2026-12-23T11:30:18.513Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
-      "durationMin": 0,
-      "contentType": "investorInterview",
-      "novelty": 78,
-      "editorBoost": 3,
-      "thumbnail": "https://i3.ytimg.com/vi/N-twJrZT2wc/hqdefault.jpg",
-      "summary": "投资观点信号，来自 Bloomberg Television：China Said to Mull Rare Earth Curbs Over US Chip Bill | The Pulse 12/23/2026",
-      "topics": [
-        "Markets",
-        "Technology Investing",
-        "Macro",
-        "Compute"
-      ],
-      "assets": [
-        "NVDA",
-        "MSFT",
-        "BTC"
-      ],
-      "relevance": 36,
-      "quality": {
-        "metrics": "estimated",
-        "transcript": "not_connected",
-        "summary": "title_based",
-        "sourceVerified": true
-      },
-      "investment": {
-        "direction": "科技成长",
-        "stance": "公开观点",
-        "horizon": "长期跟踪",
-        "conviction": 63,
-        "riskTone": "热度为估算，需接 YouTube API 校准",
-        "thesis": [
-          "已通过主题相关性过滤",
-          "保留原视频直达链接",
-          "适合作为今日情报入口"
-        ]
-      },
-      "metrics": [
-        {
-          "at": "2026-12-23T05:30:21.428Z",
-          "views": 31416,
-          "likes": 683,
-          "comments": 76,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
         },
         {
-          "at": "2026-12-23T11:30:18.513Z",
-          "views": 43634,
-          "likes": 1004,
-          "comments": 122,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T19:00:24.450Z",
-          "views": 139184,
-          "likes": 3201,
-          "comments": 390,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        }
-      ]
-    },
-    {
-      "id": "yahoo-finance-ojlIHJSQYvw",
-      "title": "Ross Buhrdorf on Mark Cuban, AI, and paying his staff to start side hustles",
-      "person": "Warren Buffett",
-      "investor": "Warren Buffett",
-      "sourceId": "yahoo-finance",
-      "domain": "Investing",
-      "platform": "YouTube",
-      "originalUrl": "https://www.youtube.com/watch?v=ojlIHJSQYvw",
-      "linkStatus": "verified",
-      "publishedAt": "2026-12-23T00:00:13+00:00",
-      "discoveredAt": "2026-12-23T02:23:08.735Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
-      "durationMin": 0,
-      "contentType": "investorInterview",
-      "novelty": 78,
-      "editorBoost": 3,
-      "thumbnail": "https://i4.ytimg.com/vi/ojlIHJSQYvw/hqdefault.jpg",
-      "summary": "投资观点信号，来自 Yahoo Finance：Ross Buhrdorf on Mark Cuban, AI, and paying his staff to start side hustles",
-      "topics": [
-        "Markets",
-        "Technology Investing",
-        "Macro"
-      ],
-      "assets": [
-        "NVDA",
-        "TSLA",
-        "BRK"
-      ],
-      "relevance": 36,
-      "quality": {
-        "metrics": "estimated",
-        "transcript": "not_connected",
-        "summary": "title_based",
-        "sourceVerified": true
-      },
-      "investment": {
-        "direction": "科技成长",
-        "stance": "公开观点",
-        "horizon": "长期跟踪",
-        "conviction": 63,
-        "riskTone": "热度为估算，需接 YouTube API 校准",
-        "thesis": [
-          "已通过主题相关性过滤",
-          "保留原视频直达链接",
-          "适合作为今日情报入口"
-        ]
-      },
-      "metrics": [
-        {
-          "at": "2026-12-22T20:23:11.200Z",
-          "views": 31416,
-          "likes": 683,
-          "comments": 76,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T02:23:08.735Z",
-          "views": 43634,
-          "likes": 1004,
-          "comments": 122,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T11:30:18.513Z",
-          "views": 90436,
-          "likes": 2080,
-          "comments": 253,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T19:00:24.450Z",
-          "views": 107264,
-          "likes": 2467,
-          "comments": 300,
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 73373,
+          "likes": 1688,
+          "comments": 205,
           "xReposts": 0,
           "xQuotes": 0,
           "xBookmarks": 0,
@@ -15485,7 +16217,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-16T15:00:36+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 78,
@@ -15587,6 +16319,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 394660,
+          "likes": 9077,
+          "comments": 1105,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -15602,7 +16345,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-10-19T04:22:04+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 78,
@@ -15704,6 +16447,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 231840,
+          "likes": 5332,
+          "comments": 649,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -15719,7 +16473,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-18T06:06:56+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "keynote",
       "novelty": 78,
@@ -15743,17 +16497,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 115842,
-          "likes": 2664,
-          "comments": 324,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 118153,
@@ -15830,6 +16573,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 129644,
+          "likes": 2982,
+          "comments": 363,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -15845,7 +16599,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-15T15:57:05+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -15869,17 +16623,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 162898,
-          "likes": 3747,
-          "comments": 456,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 164572,
@@ -15956,6 +16699,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 173777,
+          "likes": 3997,
+          "comments": 487,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -15971,7 +16725,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-10T10:00:10+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 86,
@@ -16061,6 +16815,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 1017346,
+          "likes": 23399,
+          "comments": 2849,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -16076,7 +16841,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-24T22:21:28+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "keynote",
       "novelty": 78,
@@ -16165,6 +16930,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 330330,
+          "likes": 7598,
+          "comments": 925,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -16180,7 +16956,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-05T13:00:07+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -16204,17 +16980,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 135240,
-          "likes": 3111,
-          "comments": 379,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 135240,
@@ -16291,6 +17056,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 135240,
+          "likes": 3111,
+          "comments": 379,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -16306,7 +17082,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-10-27T12:00:08+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "marketRoundtable",
       "novelty": 70,
@@ -16395,6 +17171,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 102816,
+          "likes": 2365,
+          "comments": 288,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -16410,7 +17197,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-10-21T14:30:25+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -16500,75 +17287,12 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
-        }
-      ]
-    },
-    {
-      "id": "bloomberg-Tuyhn1wvCck",
-      "title": "Bostic Says 'We Have an Inflation Problem'",
-      "person": "Market leaders",
-      "investor": "Market leaders",
-      "sourceId": "bloomberg",
-      "domain": "Investing",
-      "platform": "YouTube",
-      "originalUrl": "https://www.youtube.com/watch?v=Tuyhn1wvCck",
-      "linkStatus": "verified",
-      "publishedAt": "2026-12-23T14:19:38+00:00",
-      "discoveredAt": "2026-12-23T19:00:24.450Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
-      "durationMin": 0,
-      "contentType": "investorInterview",
-      "novelty": 78,
-      "editorBoost": 3,
-      "thumbnail": "https://i1.ytimg.com/vi/Tuyhn1wvCck/hqdefault.jpg",
-      "summary": "投资观点信号，来自 Bloomberg Television：Bostic Says 'We Have an Inflation Problem'",
-      "topics": [
-        "Markets",
-        "Technology Investing",
-        "Macro",
-        "全球宏观"
-      ],
-      "assets": [
-        "NVDA",
-        "MSFT",
-        "BTC"
-      ],
-      "relevance": 30,
-      "quality": {
-        "metrics": "estimated",
-        "transcript": "not_connected",
-        "summary": "title_based",
-        "sourceVerified": true
-      },
-      "investment": {
-        "direction": "全球宏观",
-        "stance": "公开观点",
-        "horizon": "长期跟踪",
-        "conviction": 62,
-        "riskTone": "热度为估算，需接 YouTube API 校准",
-        "thesis": [
-          "已通过主题相关性过滤",
-          "保留原视频直达链接",
-          "适合作为今日情报入口"
-        ]
-      },
-      "metrics": [
-        {
-          "at": "2026-12-23T13:00:27.190Z",
-          "views": 93819,
-          "likes": 2038,
-          "comments": 226,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
         },
         {
-          "at": "2026-12-23T19:00:24.450Z",
-          "views": 130304,
-          "likes": 2997,
-          "comments": 365,
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 212520,
+          "likes": 4888,
+          "comments": 595,
           "xReposts": 0,
           "xQuotes": 0,
           "xBookmarks": 0,
@@ -16578,33 +17302,34 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       ]
     },
     {
-      "id": "bloomberg-488IxtxvUbU",
-      "title": "Stocks Steady Ahead of PCE; Trump Says No Immediate Plans to Strike Iran",
-      "person": "Market leaders",
-      "investor": "Market leaders",
-      "sourceId": "bloomberg",
-      "domain": "Investing",
+      "id": "dwarkesh-QQ_5my0nD4A",
+      "title": "What Robots Will Be Able to Do by the End of 2027 – Sergey Levine",
+      "person": "Dwarkesh Patel",
+      "investor": "",
+      "sourceId": "dwarkesh",
+      "domain": "AI",
       "platform": "YouTube",
-      "originalUrl": "https://www.youtube.com/watch?v=488IxtxvUbU",
+      "originalUrl": "https://www.youtube.com/watch?v=QQ_5my0nD4A",
       "linkStatus": "verified",
-      "publishedAt": "2026-12-23T14:06:21+00:00",
-      "discoveredAt": "2026-12-23T19:00:24.450Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "publishedAt": "2026-12-23T19:02:10+00:00",
+      "discoveredAt": "2026-12-24T00:23:44.146Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
-      "contentType": "investorInterview",
-      "novelty": 78,
-      "editorBoost": 3,
-      "thumbnail": "https://i1.ytimg.com/vi/488IxtxvUbU/hqdefault.jpg",
-      "summary": "投资观点信号，来自 Bloomberg Television：Stocks Steady Ahead of PCE; Trump Says No Immediate Plans to Strike Iran",
+      "contentType": "founderInterview",
+      "novelty": 86,
+      "editorBoost": 5,
+      "thumbnail": "https://i2.ytimg.com/vi/QQ_5my0nD4A/hqdefault.jpg",
+      "summary": "科技信号，来自 Dwarkesh Podcast：What Robots Will Be Able to Do by the End of 2027 – Sergey Levine",
       "topics": [
-        "Markets",
-        "Technology Investing",
-        "Macro"
+        "Scaling Laws",
+        "Open Models",
+        "Synthetic Data",
+        "AI Agents"
       ],
       "assets": [
-        "NVDA",
-        "MSFT",
-        "BTC"
+        "Anthropic",
+        "Google",
+        "OpenAI"
       ],
       "relevance": 30,
       "quality": {
@@ -16613,24 +17338,12 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "summary": "title_based",
         "sourceVerified": true
       },
-      "investment": {
-        "direction": "科技成长",
-        "stance": "公开观点",
-        "horizon": "长期跟踪",
-        "conviction": 62,
-        "riskTone": "热度为估算，需接 YouTube API 校准",
-        "thesis": [
-          "已通过主题相关性过滤",
-          "保留原视频直达链接",
-          "适合作为今日情报入口"
-        ]
-      },
       "metrics": [
         {
-          "at": "2026-12-23T13:00:27.190Z",
-          "views": 62358,
-          "likes": 1355,
-          "comments": 151,
+          "at": "2026-12-23T18:23:47.287Z",
+          "views": 54134,
+          "likes": 1176,
+          "comments": 131,
           "xReposts": 0,
           "xQuotes": 0,
           "xBookmarks": 0,
@@ -16638,106 +17351,10 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "source": "estimated_baseline"
         },
         {
-          "at": "2026-12-23T19:00:24.450Z",
-          "views": 86609,
-          "likes": 1992,
-          "comments": 243,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        }
-      ]
-    },
-    {
-      "id": "yahoo-finance-Xwc3IjD2Srw",
-      "title": "Nasdaq Falls as Chip Stocks Slide on New Export Rules | Yahoo Finance at the Close",
-      "person": "Warren Buffett",
-      "investor": "Warren Buffett",
-      "sourceId": "yahoo-finance",
-      "domain": "Investing",
-      "platform": "YouTube",
-      "originalUrl": "https://www.youtube.com/watch?v=Xwc3IjD2Srw",
-      "linkStatus": "verified",
-      "publishedAt": "2026-12-22T21:38:03+00:00",
-      "discoveredAt": "2026-12-23T02:23:08.735Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
-      "durationMin": 0,
-      "contentType": "investorInterview",
-      "novelty": 78,
-      "editorBoost": 3,
-      "thumbnail": "https://i1.ytimg.com/vi/Xwc3IjD2Srw/hqdefault.jpg",
-      "summary": "投资观点信号，来自 Yahoo Finance：Nasdaq Falls as Chip Stocks Slide on New Export Rules | Yahoo Finance at the Close",
-      "topics": [
-        "Markets",
-        "Technology Investing",
-        "Macro",
-        "Compute"
-      ],
-      "assets": [
-        "NVDA",
-        "TSLA",
-        "BRK"
-      ],
-      "relevance": 30,
-      "quality": {
-        "metrics": "estimated",
-        "transcript": "not_connected",
-        "summary": "title_based",
-        "sourceVerified": true
-      },
-      "investment": {
-        "direction": "科技成长",
-        "stance": "公开观点",
-        "horizon": "长期跟踪",
-        "conviction": 62,
-        "riskTone": "热度为估算，需接 YouTube API 校准",
-        "thesis": [
-          "已通过主题相关性过滤",
-          "保留原视频直达链接",
-          "适合作为今日情报入口"
-        ]
-      },
-      "metrics": [
-        {
-          "at": "2026-12-22T20:23:11.200Z",
-          "views": 56666,
-          "likes": 1231,
-          "comments": 136,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T02:23:08.735Z",
-          "views": 78703,
-          "likes": 1810,
-          "comments": 220,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T11:30:18.513Z",
-          "views": 121432,
-          "likes": 2793,
-          "comments": 340,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T19:00:24.450Z",
-          "views": 139803,
-          "likes": 3215,
-          "comments": 391,
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 75186,
+          "likes": 1729,
+          "comments": 211,
           "xReposts": 0,
           "xQuotes": 0,
           "xBookmarks": 0,
@@ -16758,7 +17375,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-21T15:00:33+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 78,
@@ -16860,6 +17477,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 324034,
+          "likes": 7453,
+          "comments": 907,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -16875,7 +17503,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-16T16:00:19+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "podcast",
       "novelty": 78,
@@ -16900,17 +17528,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 127528,
-          "likes": 2933,
-          "comments": 357,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 129151,
@@ -16987,6 +17604,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 137829,
+          "likes": 3170,
+          "comments": 386,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -17002,7 +17630,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-15T20:05:29+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "founderInterview",
       "novelty": 86,
@@ -17093,40 +17721,49 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 221180,
+          "likes": 5087,
+          "comments": 619,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
     {
-      "id": "dwarkesh-GuJU3jHAy6I",
-      "title": "Why the Chip Lead Over China Only Buys 5 Years – Daniel Kokotajlo & Ege Erdil",
-      "person": "Dwarkesh Patel",
+      "id": "openai-wEkJ3qe5adM",
+      "title": "Holiday Fireplace with dots",
+      "person": "Sam Altman",
       "investor": "",
-      "sourceId": "dwarkesh",
+      "sourceId": "openai",
       "domain": "AI",
       "platform": "YouTube",
-      "originalUrl": "https://www.youtube.com/watch?v=GuJU3jHAy6I",
+      "originalUrl": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
       "linkStatus": "verified",
-      "publishedAt": "2026-12-09T16:00:36+00:00",
-      "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "publishedAt": "2026-12-23T20:25:21+00:00",
+      "discoveredAt": "2026-12-24T00:23:44.146Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
-      "contentType": "founderInterview",
+      "contentType": "officialLaunch",
       "novelty": 86,
       "editorBoost": 5,
-      "thumbnail": "https://i4.ytimg.com/vi/GuJU3jHAy6I/hqdefault.jpg",
-      "summary": "科技信号，来自 Dwarkesh Podcast：Why the Chip Lead Over China Only Buys 5 Years – Daniel Kokotajlo & Ege Erdil",
+      "thumbnail": "https://i4.ytimg.com/vi/wEkJ3qe5adM/hqdefault.jpg",
+      "summary": "科技信号，来自 OpenAI：Holiday Fireplace with dots",
       "topics": [
-        "Scaling Laws",
-        "Open Models",
-        "Synthetic Data",
+        "AI Agents",
+        "Inference",
         "Compute"
       ],
       "assets": [
-        "Anthropic",
-        "Google",
-        "OpenAI"
+        "OpenAI",
+        "ChatGPT"
       ],
-      "relevance": 30,
+      "relevance": 28,
       "quality": {
         "metrics": "estimated",
         "transcript": "not_connected",
@@ -17135,10 +17772,10 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       },
       "metrics": [
         {
-          "at": "2026-12-22T09:53:48.589Z",
-          "views": 293592,
-          "likes": 6378,
-          "comments": 708,
+          "at": "2026-12-23T18:23:47.284Z",
+          "views": 293493,
+          "likes": 6375,
+          "comments": 707,
           "xReposts": 0,
           "xQuotes": 0,
           "xBookmarks": 0,
@@ -17146,54 +17783,10 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "source": "estimated_baseline"
         },
         {
-          "at": "2026-12-22T15:53:46.204Z",
-          "views": 407766,
-          "likes": 9379,
-          "comments": 1142,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-22T21:28:58.659Z",
-          "views": 409022,
-          "likes": 9408,
-          "comments": 1145,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T02:23:08.735Z",
-          "views": 410107,
-          "likes": 9432,
-          "comments": 1148,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T11:30:18.513Z",
-          "views": 412080,
-          "likes": 9478,
-          "comments": 1154,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T19:00:24.450Z",
-          "views": 413664,
-          "likes": 9514,
-          "comments": 1158,
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 407629,
+          "likes": 9375,
+          "comments": 1141,
           "xReposts": 0,
           "xQuotes": 0,
           "xBookmarks": 0,
@@ -17214,7 +17807,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-22T19:48:07+00:00",
       "discoveredAt": "2026-12-22T21:28:58.659Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 86,
@@ -17292,6 +17885,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 826350,
+          "likes": 19006,
+          "comments": 2314,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -17307,7 +17911,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-21T17:25:22+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 86,
@@ -17396,6 +18000,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 998171,
+          "likes": 22958,
+          "comments": 2795,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -17411,7 +18026,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-21T14:12:43+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 86,
@@ -17500,6 +18115,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 920757,
+          "likes": 21177,
+          "comments": 2578,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -17515,7 +18141,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-21T14:12:19+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 86,
@@ -17604,105 +18230,12 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
-        }
-      ]
-    },
-    {
-      "id": "openai-OA4coY6IbQ4",
-      "title": "Introducing Skydive",
-      "person": "Sam Altman",
-      "investor": "",
-      "sourceId": "openai",
-      "domain": "AI",
-      "platform": "YouTube",
-      "originalUrl": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
-      "linkStatus": "verified",
-      "publishedAt": "2026-12-20T19:55:19+00:00",
-      "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
-      "durationMin": 0,
-      "contentType": "officialLaunch",
-      "novelty": 86,
-      "editorBoost": 5,
-      "thumbnail": "https://i4.ytimg.com/vi/OA4coY6IbQ4/hqdefault.jpg",
-      "summary": "科技信号，来自 OpenAI：Introducing Skydive",
-      "topics": [
-        "AI Agents",
-        "Inference",
-        "Compute"
-      ],
-      "assets": [
-        "OpenAI",
-        "ChatGPT"
-      ],
-      "relevance": 28,
-      "quality": {
-        "metrics": "estimated",
-        "transcript": "not_connected",
-        "summary": "title_based",
-        "sourceVerified": true
-      },
-      "metrics": [
-        {
-          "at": "2026-12-22T09:53:48.587Z",
-          "views": 752036,
-          "likes": 16336,
-          "comments": 1814,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
         },
         {
-          "at": "2026-12-22T15:53:46.204Z",
-          "views": 1044495,
-          "likes": 24023,
-          "comments": 2925,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-22T21:28:58.659Z",
-          "views": 1076630,
-          "likes": 24762,
-          "comments": 3015,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T02:23:08.735Z",
-          "views": 1102025,
-          "likes": 25347,
-          "comments": 3086,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T11:30:18.513Z",
-          "views": 1143799,
-          "likes": 26307,
-          "comments": 3203,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T19:00:24.450Z",
-          "views": 1173955,
-          "likes": 27001,
-          "comments": 3287,
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 1086690,
+          "likes": 24994,
+          "comments": 3043,
           "xReposts": 0,
           "xQuotes": 0,
           "xBookmarks": 0,
@@ -17723,7 +18256,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-17T12:10:42+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 86,
@@ -17812,6 +18345,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 286544,
+          "likes": 6591,
+          "comments": 802,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -17827,7 +18371,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-16T18:15:50+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 86,
@@ -17916,6 +18460,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 422728,
+          "likes": 9723,
+          "comments": 1184,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -17931,7 +18486,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-16T12:05:24+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 86,
@@ -18020,6 +18575,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 376460,
+          "likes": 8659,
+          "comments": 1054,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -18035,7 +18601,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-15T17:57:04+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 86,
@@ -18124,6 +18690,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 600045,
+          "likes": 13801,
+          "comments": 1680,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -18139,7 +18716,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-14T14:40:47+00:00",
       "discoveredAt": "2026-12-17T13:09:07.357Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -18163,17 +18740,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 84038,
-          "likes": 1933,
-          "comments": 235,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 84752,
@@ -18250,6 +18816,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 88771,
+          "likes": 2042,
+          "comments": 249,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -18265,7 +18842,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-11T15:00:26+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -18289,17 +18866,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 122074,
-          "likes": 2808,
-          "comments": 342,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 122762,
@@ -18376,6 +18942,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 126785,
+          "likes": 2916,
+          "comments": 355,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -18391,7 +18968,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-11T06:00:41+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -18414,17 +18991,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 74573,
-          "likes": 1715,
-          "comments": 209,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 74976,
@@ -18501,6 +19067,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 77339,
+          "likes": 1779,
+          "comments": 217,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -18516,7 +19093,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-08T16:56:53+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 86,
@@ -18605,6 +19182,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 604492,
+          "likes": 13903,
+          "comments": 1693,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -18620,7 +19208,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-04T17:25:48+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -18644,17 +19232,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 138264,
-          "likes": 3180,
-          "comments": 387,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 138688,
@@ -18731,6 +19308,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 141276,
+          "likes": 3249,
+          "comments": 396,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -18746,7 +19334,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-04T17:01:38+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -18770,17 +19358,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 153144,
-          "likes": 3522,
-          "comments": 429,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 153613,
@@ -18857,6 +19434,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 156477,
+          "likes": 3599,
+          "comments": 438,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -18872,7 +19460,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-03T23:07:20+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -18896,17 +19484,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 97839,
-          "likes": 2250,
-          "comments": 274,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 98124,
@@ -18983,6 +19560,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 99869,
+          "likes": 2297,
+          "comments": 280,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -18998,7 +19586,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-28T09:07:59+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 86,
@@ -19021,17 +19609,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 351912,
-          "likes": 8094,
-          "comments": 985,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 352660,
@@ -19108,6 +19685,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 356265,
+          "likes": 8194,
+          "comments": 998,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -19123,7 +19711,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-28T09:06:37+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 86,
@@ -19146,17 +19734,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 198516,
-          "likes": 4566,
-          "comments": 556,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 198938,
@@ -19233,6 +19810,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 200970,
+          "likes": 4622,
+          "comments": 563,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -19248,7 +19836,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-28T09:02:31+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 86,
@@ -19271,17 +19859,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 336882,
-          "likes": 7748,
-          "comments": 943,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 337598,
@@ -19358,6 +19935,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 341040,
+          "likes": 7844,
+          "comments": 955,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -19373,7 +19961,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-28T09:02:31+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 86,
@@ -19396,17 +19984,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 369968,
-          "likes": 8509,
-          "comments": 1036,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 370755,
@@ -19483,6 +20060,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 374535,
+          "likes": 8614,
+          "comments": 1049,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -19498,7 +20086,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-28T09:01:58+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 86,
@@ -19521,17 +20109,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 409072,
-          "likes": 9409,
-          "comments": 1145,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 409941,
@@ -19608,6 +20185,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 414120,
+          "likes": 9525,
+          "comments": 1160,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -19623,7 +20211,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-28T09:01:58+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 86,
@@ -19646,17 +20234,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 318835,
-          "likes": 7333,
-          "comments": 893,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 319513,
@@ -19733,6 +20310,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 322770,
+          "likes": 7424,
+          "comments": 904,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -19748,7 +20336,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-28T08:59:31+00:00",
       "discoveredAt": "2026-12-19T12:13:28.400Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 86,
@@ -19771,17 +20359,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 255673,
-          "likes": 5880,
-          "comments": 716,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 256216,
@@ -19858,6 +20435,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 258825,
+          "likes": 5953,
+          "comments": 725,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -19873,7 +20461,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-17T18:54:51+00:00",
       "discoveredAt": "2026-12-17T23:38:43.164Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -19897,17 +20485,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 140619,
-          "likes": 3234,
-          "comments": 394,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 143031,
@@ -19984,6 +20561,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 155347,
+          "likes": 3573,
+          "comments": 435,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -19999,7 +20587,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-15T19:12:17+00:00",
       "discoveredAt": "2026-12-17T13:09:07.357Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -20023,17 +20611,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 151115,
-          "likes": 3476,
-          "comments": 423,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 152710,
@@ -20110,6 +20687,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 161452,
+          "likes": 3713,
+          "comments": 452,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -20125,7 +20713,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-12T07:23:56+00:00",
       "discoveredAt": "2026-12-17T13:09:07.357Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -20149,17 +20737,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 161604,
-          "likes": 3717,
-          "comments": 452,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 162591,
@@ -20236,6 +20813,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 168332,
+          "likes": 3872,
+          "comments": 471,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -20251,7 +20839,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-11T19:30:42+00:00",
       "discoveredAt": "2026-12-17T13:09:07.357Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -20275,17 +20863,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         "sourceVerified": true
       },
       "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 102903,
-          "likes": 2367,
-          "comments": 288,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
         {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 103496,
@@ -20362,140 +20939,12 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
-        }
-      ]
-    },
-    {
-      "id": "ark-invest-yUOOCw5ArVo",
-      "title": "Sneak Peek - In The Know With Cathie Wood",
-      "person": "Cathie Wood",
-      "investor": "Cathie Wood",
-      "sourceId": "ark-invest",
-      "domain": "Investing",
-      "platform": "YouTube",
-      "originalUrl": "https://www.youtube.com/watch?v=yUOOCw5ArVo",
-      "linkStatus": "verified",
-      "publishedAt": "2026-12-04T19:39:13+00:00",
-      "discoveredAt": "2026-12-17T13:09:07.357Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
-      "durationMin": 0,
-      "contentType": "investorInterview",
-      "novelty": 78,
-      "editorBoost": 3,
-      "thumbnail": "https://i2.ytimg.com/vi/yUOOCw5ArVo/hqdefault.jpg",
-      "summary": "投资观点信号，来自 ARK Invest：Sneak Peek - In The Know With Cathie Wood",
-      "topics": [
-        "AI 基建",
-        "应用层",
-        "Robotics"
-      ],
-      "assets": [
-        "TSLA",
-        "NVDA",
-        "COIN"
-      ],
-      "relevance": 26,
-      "quality": {
-        "metrics": "estimated",
-        "transcript": "not_connected",
-        "summary": "title_based",
-        "sourceVerified": true
-      },
-      "investment": {
-        "direction": "科技成长",
-        "stance": "公开观点",
-        "horizon": "长期跟踪",
-        "conviction": 62,
-        "riskTone": "热度为估算，需接 YouTube API 校准",
-        "thesis": [
-          "已通过主题相关性过滤",
-          "保留原视频直达链接",
-          "适合作为今日情报入口"
-        ]
-      },
-      "metrics": [
-        {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 240845,
-          "likes": 5539,
-          "comments": 674,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
         },
         {
-          "at": "2026-12-21T23:02:19.036Z",
-          "views": 241589,
-          "likes": 5557,
-          "comments": 676,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-22T06:45:31.711Z",
-          "views": 242333,
-          "likes": 5574,
-          "comments": 679,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-22T15:53:46.204Z",
-          "views": 243196,
-          "likes": 5594,
-          "comments": 681,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-22T21:28:58.659Z",
-          "views": 243715,
-          "likes": 5605,
-          "comments": 682,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T02:23:08.735Z",
-          "views": 244165,
-          "likes": 5616,
-          "comments": 684,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T11:30:18.513Z",
-          "views": 244989,
-          "likes": 5635,
-          "comments": 686,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
-          "at": "2026-12-23T19:00:24.450Z",
-          "views": 245653,
-          "likes": 5650,
-          "comments": 688,
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 106956,
+          "likes": 2460,
+          "comments": 299,
           "xReposts": 0,
           "xQuotes": 0,
           "xBookmarks": 0,
@@ -20516,7 +20965,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-18T18:33:51+00:00",
       "discoveredAt": "2026-12-17T13:09:07.357Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "officialLaunch",
       "novelty": 78,
@@ -20541,17 +20990,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       },
       "metrics": [
         {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 104370,
-          "likes": 2401,
-          "comments": 292,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 104370,
           "likes": 2401,
@@ -20627,6 +21065,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 104370,
+          "likes": 2401,
+          "comments": 292,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -20642,7 +21091,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-23T12:00:37+00:00",
       "discoveredAt": "2026-12-23T19:00:24.450Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "podcast",
       "novelty": 86,
@@ -20688,6 +21137,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 102884,
+          "likes": 2366,
+          "comments": 288,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -20703,7 +21163,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-22T12:00:10+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "podcast",
       "novelty": 86,
@@ -20793,6 +21253,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 162861,
+          "likes": 3746,
+          "comments": 456,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -20808,7 +21279,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-21T12:00:13+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "podcast",
       "novelty": 86,
@@ -20898,6 +21369,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 135587,
+          "likes": 3119,
+          "comments": 380,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -20913,7 +21395,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-18T15:00:26+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "founderInterview",
       "novelty": 78,
@@ -21002,6 +21484,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 93418,
+          "likes": 2149,
+          "comments": 262,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -21017,7 +21510,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-17T12:00:04+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "podcast",
       "novelty": 86,
@@ -21107,6 +21600,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 188086,
+          "likes": 4326,
+          "comments": 527,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -21122,7 +21626,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-16T12:00:05+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "podcast",
       "novelty": 86,
@@ -21213,6 +21717,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 141799,
+          "likes": 3261,
+          "comments": 397,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -21228,7 +21743,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-15T12:43:13+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "podcast",
       "novelty": 86,
@@ -21318,6 +21833,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 209158,
+          "likes": 4811,
+          "comments": 586,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -21333,7 +21859,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-14T12:00:05+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "podcast",
       "novelty": 86,
@@ -21423,6 +21949,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 205941,
+          "likes": 4737,
+          "comments": 577,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -21438,7 +21975,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-13T22:14:15+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "founderInterview",
       "novelty": 78,
@@ -21527,6 +22064,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 125275,
+          "likes": 2881,
+          "comments": 351,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -21542,7 +22090,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-12-01T14:15:05+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "podcast",
       "novelty": 78,
@@ -21630,6 +22178,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 163127,
+          "likes": 3752,
+          "comments": 457,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -21645,7 +22204,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-25T14:07:17+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "podcast",
       "novelty": 78,
@@ -21734,6 +22293,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 132300,
+          "likes": 3043,
+          "comments": 370,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -21749,7 +22319,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-20T18:30:04+00:00",
       "discoveredAt": "2026-12-16T17:15:57.259Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 78,
@@ -21787,17 +22357,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       },
       "metrics": [
         {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 162792,
-          "likes": 3744,
-          "comments": 456,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 162792,
           "likes": 3744,
@@ -21873,6 +22432,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 162792,
+          "likes": 3744,
+          "comments": 456,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -21888,7 +22458,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-20T16:41:03+00:00",
       "discoveredAt": "2026-12-16T17:15:57.259Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 78,
@@ -21926,17 +22496,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       },
       "metrics": [
         {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 212268,
-          "likes": 4882,
-          "comments": 594,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 212268,
           "likes": 4882,
@@ -22012,6 +22571,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 212268,
+          "likes": 4882,
+          "comments": 594,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -22027,7 +22597,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-20T11:16:51+00:00",
       "discoveredAt": "2026-12-22T15:53:46.204Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "podcast",
       "novelty": 78,
@@ -22115,6 +22685,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 107310,
+          "likes": 2468,
+          "comments": 300,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -22130,7 +22711,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-11-05T20:17:47+00:00",
       "discoveredAt": "2026-12-16T17:15:57.259Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 78,
@@ -22169,17 +22750,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       },
       "metrics": [
         {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 183540,
-          "likes": 4221,
-          "comments": 514,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 183540,
           "likes": 4221,
@@ -22255,6 +22825,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
           "xBookmarks": 0,
           "xImpressions": 0,
           "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
+          "views": 183540,
+          "likes": 4221,
+          "comments": 514,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
         }
       ]
     },
@@ -22270,7 +22851,7 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       "linkStatus": "verified",
       "publishedAt": "2026-10-27T20:19:16+00:00",
       "discoveredAt": "2026-12-16T17:15:57.259Z",
-      "processedAt": "2026-12-23T19:00:24.450Z",
+      "processedAt": "2026-12-24T00:23:44.146Z",
       "durationMin": 0,
       "contentType": "investorInterview",
       "novelty": 78,
@@ -22308,17 +22889,6 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
       },
       "metrics": [
         {
-          "at": "2026-12-21T15:27:50.012Z",
-          "views": 142044,
-          "likes": 3267,
-          "comments": 398,
-          "xReposts": 0,
-          "xQuotes": 0,
-          "xBookmarks": 0,
-          "xImpressions": 0,
-          "source": "estimated_baseline"
-        },
-        {
           "at": "2026-12-21T23:02:19.036Z",
           "views": 142044,
           "likes": 3267,
@@ -22386,6 +22956,17 @@ window.__ALPHA_RADAR_LIVE_DATA__ = {
         },
         {
           "at": "2026-12-23T19:00:24.450Z",
+          "views": 142044,
+          "likes": 3267,
+          "comments": 398,
+          "xReposts": 0,
+          "xQuotes": 0,
+          "xBookmarks": 0,
+          "xImpressions": 0,
+          "source": "estimated_baseline"
+        },
+        {
+          "at": "2026-12-24T00:23:44.146Z",
           "views": 142044,
           "likes": 3267,
           "comments": 398,
